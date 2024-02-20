@@ -13,6 +13,11 @@
     * 安装后，等待每10分钟自动运行，首次使用需等待10分钟第一次刷新
 
 # 安装链接
+  * Akamaized
+    * 🆕V1.0版
+      * Surge(Shadowrocket):
+        * 🆕点击一键安装(Shadowrocket): [DualSubs.AddOn.Akamaized.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Akamaized.sgmodule "🍿️ DualSubs: ➕ AddOn (Akamaized)")
+        * `模块`链接: [DualSubs.AddOn.Akamaized.sgmodule](../raw/main/modules/DualSubs.AddOn.Akamaized.sgmodule "🍿️ DualSubs: ➕ AddOn (Akamaized)")
   * Microsoft Translate
     * 🆕V1.0版
       * Loon:
