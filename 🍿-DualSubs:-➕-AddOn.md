@@ -28,11 +28,11 @@
     * 🆕V1.0版
       * Loon:
         * 🆕点击一键安装: [DualSubs.AddOn.Microsoft.Translate.plugin](https://api.boxjs.app/loon/import?plugin=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.plugin "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)") 
-        * `插件`链接: [DualSubs.AddOn.Microsoft.Translate.plugin](../raw/main/modules/AddOn.Microsoft.Translate.plugin "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
+        * `插件`链接: [DualSubs.AddOn.Microsoft.Translate.plugin](../raw/main/modules/DualSubs.AddOn.Microsoft.Translate.plugin "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
       * Quantumult X:
         * 修改配置文件，在`[task_local]`段添加如下内容：
           ```
-          */10 * * * * https://github.com/DualSubs/AddOn/raw/main/js/DualSubs.AddOn.Microsoft.Translate.js, tag=🍿️ DualSubs: ➕ AddOn (Microsoft Translate), img-url=https://github.com/Koolson/Qure/raw/master/IconSet/Color/Microsoft.png, enabled=true 
+          */10 * * * * https://github.com/DualSubs/AddOn/raw/main/js/AddOn.Microsoft.Translate.js, tag=🍿️ DualSubs: ➕ AddOn (Microsoft Translate), img-url=https://github.com/Koolson/Qure/raw/master/IconSet/Color/Microsoft.png, enabled=true 
       * Surge(Shadowrocket):
         * 🆕点击一键安装(Shadowrocket): [DualSubs.AddOn.Microsoft.Translate.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
         * `模块`链接: [DualSubs.AddOn.Microsoft.Translate.sgmodule](../raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
