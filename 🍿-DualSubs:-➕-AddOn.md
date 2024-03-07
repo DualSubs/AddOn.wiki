@@ -33,12 +33,14 @@
         * 修改配置文件，在`[task_local]`段添加如下内容：
           ```
           */10 * * * * https://github.com/DualSubs/AddOn/raw/main/js/AddOn.Microsoft.Translate.js, tag=🍿️ DualSubs: ➕ AddOn (Microsoft Translate), img-url=https://github.com/Koolson/Qure/raw/master/IconSet/Color/Microsoft.png, enabled=true 
-      * Surge(Shadowrocket):
-        * 🆕点击一键安装(Shadowrocket): [DualSubs.AddOn.Microsoft.Translate.sgmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
-    * 🆕点击一键安装(Surge): [DualSubs.AddOn.Microsoft.Translate.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
+      * Surge:
+    * 🆕点击一键安装: [DualSubs.AddOn.Microsoft.Translate.sgmodule](https://api.boxjs.app/surge/install-module?url=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
         * `模块`链接: [DualSubs.AddOn.Microsoft.Translate.sgmodule](../raw/main/modules/DualSubs.AddOn.Microsoft.Translate.sgmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
       * Stash:
         * `覆写`链接: [DualSubs.AddOn.Microsoft.Translate.stoverride](../raw/main/modules/DualSubs.AddOn.Microsoft.Translate.stoverride "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
+      * Shadowrocket:
+        * 🆕点击一键安装: [DualSubs.AddOn.Microsoft.Translate.srmodule](https://api.boxjs.app/shadowrocket/install?module=https://github.com/DualSubs/AddOn/raw/main/modules/DualSubs.AddOn.Microsoft.Translate.srmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
+        * `模块`链接: [DualSubs.AddOn.Microsoft.Translate.srmodule](../raw/main/modules/DualSubs.AddOn.Microsoft.Translate.srmodule "🍿️ DualSubs: ➕ AddOn (Microsoft Translate)")
 
 # 更新日志
   * Microsoft Translate
